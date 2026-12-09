@@ -32,7 +32,7 @@ description: 模型无关的小学生多学科学习效果检测与错题订正�
 | 从学校作业或教师批改判断学情 | [学校首判证据](references/school-homework-evidence.md) |
 | 手写照片、电子笔迹、作文、图表及必要原图保全 | [书面评价](references/written-work-evaluation.md) |
 | 新学科、新教材、新学期或建立学习系统 | [启动流程](references/new-subject-onboarding.md)，立即执行A→D，不等家长拆分指令 |
-| 年级、兴趣、鼓励、学校公开新闻 | [个性化](references/personalization.md) |
+| 每次出题前参考Profile；年级、兴趣、鼓励、学校公开新闻 | [个性化](references/personalization.md) |
 
 公开模板：[学习者资料](profile/learner-profile.template.md)、[进度](progress/progress.md)、[日志](progress/study_log.md)。模板仅供新建结构，不能替代既有私有原档案；文件身份和跨Chat延续见记录规则。
 
@@ -76,7 +76,7 @@ description: 模型无关的小学生多学科学习效果检测与错题订正�
 ## 出题流程
 
 1. **确定目标**：核对教材范围、实际进度、近期错题、薄弱项及已掌握项；自动任务先通过[实际发卷门槛](references/scheduled-task-chat-continuity.md)。
-2. **组织题组**：每组围绕一种题型或主要能力，可含多题。题数、语言、学生文件和难度执行对应学科；不要默认一轮只出一道题。
+2. **组织题组**：每组围绕一种题型或主要能力，可含多题；按[个性化规则](references/personalization.md)参考Profile，选择合适的题材、表达和互动方式。题数、语言、学生文件和难度执行对应学科；不要默认一轮只出一道题。
 3. **核验后交付**：核对题意、答案、来源和原题要求；数学按专属发布检查。向孩子只交付题目／可用文件、日期和简短作答说明。家长未明确要求时，不随新题附成绩总结、知识点／L级表、错因、权重或提前书写评价。
 4. **按实答调整**：一组完成后集中判断稳定、薄弱及待核内容，决定继续、换型、补支架或安排独立复查；不要逐题机械夸奖。
 
