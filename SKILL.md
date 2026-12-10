@@ -28,7 +28,7 @@ description: 模型无关的小学生多学科学习效果检测与错题订正�
 | 读取、保存、归档、计数、切换或迁移学习记录 | [记录与归档](references/recording-policy.md) |
 | 已选三次交卷／每日归档 | [批次操作](references/submission-batch-archiving.md)／[每日操作](references/daily-archiving.md)；未选不执行 |
 | 自动发卷、建立或维护任务、绑定修复、出题读取失败重试 | [任务与Chat接续](references/scheduled-task-chat-continuity.md) |
-| 教材、作业、学校计划、云端目录、学年月份、索引、来源核查及每次出题的读取清单 | [资料读取](references/cloud-storage.md) |
+| 教材、作业、学校计划、云端目录、学年月份、索引、来源核查及核心记录读取简报／失败告知 | [资料读取](references/cloud-storage.md) |
 | 从学校作业或教师批改判断学情 | [学校首判证据](references/school-homework-evidence.md) |
 | 手写照片、电子笔迹、作文、图表及必要原图保全 | [书面评价](references/written-work-evaluation.md) |
 | 新学科、新教材、新学期或建立学习系统 | [启动流程](references/new-subject-onboarding.md)，立即执行A→D，不等家长拆分指令 |
@@ -77,7 +77,7 @@ description: 模型无关的小学生多学科学习效果检测与错题订正�
 
 1. **确定目标**：核对教材范围、实际进度、近期错题、薄弱项及已掌握项；自动任务先通过[实际发卷门槛](references/scheduled-task-chat-continuity.md)。
 2. **组织题组**：每组围绕一种题型或主要能力，可含多题；按[个性化规则](references/personalization.md)参考Profile，选择合适的题材、表达和互动方式。题数、语言、学生文件和难度执行对应学科；不要默认一轮只出一道题。
-3. **核验后交付**：核对题意、答案、来源和原题要求；数学按专属发布检查。向孩子只交付题目／可用文件、日期和简短作答说明；每次在同一交付消息另向家长列出[本次资料读取清单](references/cloud-storage.md#source-read-receipt)。家长未明确要求时，不随新题附成绩总结、知识点／L级表、错因、权重或提前书写评价。
+3. **核验后交付**：核对题意、答案、来源和原题要求；数学按专属发布检查。向孩子只交付题目／可用文件、日期和简短作答说明；每次在同一交付消息按[读取报告规则](references/cloud-storage.md#source-read-receipt)向家长简报本学科原日志、原进度和最近周报的读取情况；其余资料仅在实际读取失败时报告失败及解决情况。家长未明确要求时，不随新题附成绩总结、知识点／L级表、错因、权重或提前书写评价。
 4. **按实答调整**：一组完成后集中判断稳定、薄弱及待核内容，决定继续、换型、补支架或安排独立复查；不要逐题机械夸奖。
 
 ## 反馈与订正
