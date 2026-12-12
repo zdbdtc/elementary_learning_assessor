@@ -19,7 +19,7 @@
 | 2. 执行所选保存分支 | 严格模式在触发前会话暂存；最小模式执行当次最小保存，包含已核订正完成和受影响进度/待办 | 依第4节核本轮义务，不把最小事件写入当详细复盘 |
 | 3. 触发详细复盘 | 达到统一批次条件，按原卷逐题核本批原要求、首答、帮助、订正、真实用时及后到增量；按[统一分母](recording-policy.md#score-denominators)分析能力与下一步 | 不等全对；已入日志的最小事实直接复核，不重复制造事件 |
 | 4. 合并与回读 | 用[共同写入流程](recording-policy.md#write-transaction)更新唯一日志及有变化进度/必要记录 | 同一覆盖范围一致后才按实际覆盖清结；失败保留各集合和新增真实答卷 |
-| 5. 接续学习 | 出题前按第4节核本模式保存条件，再交[自动/手动门槛](scheduled-task-chat-continuity.md#automatic-generation) | 不提前套其他模式窗口；周报按[原独立安排](recording-policy.md#report-windows)复盘，不自动清批次 |
+| 5. 接续学习 | 出题前核第4节的保存范围与到期重试，已明确选择的数学练习按[出题与补存规则](recording-policy.md#math-archive-retry)处理，再交[自动/手动门槛](scheduled-task-chat-continuity.md#automatic-generation) | 不提前套其他模式窗口；周报按[原独立安排](recording-policy.md#report-windows)复盘，不自动清批次 |
 
 ## 切换、手动补档与失败
 
